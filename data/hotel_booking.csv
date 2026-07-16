@@ -1,0 +1,1001 @@
+hotel,is_canceled,lead_time,arrival_date_year,arrival_date_month,country,market_segment,adr,reservation_status_date
+City Hotel,1,71,2016,August,GBR,Corporate,55.0,2016-08-16
+City Hotel,1,111,2016,April,FRA,Corporate,168.1,2016-04-05
+City Hotel,0,214,2017,July,FRA,Groups,162.25,2017-07-12
+Resort Hotel,1,357,2016,June,USA,Direct,211.89,2016-06-12
+Resort Hotel,0,52,2016,December,GBR,Groups,81.1,2016-12-10
+City Hotel,0,22,2016,September,IND,Corporate,121.8,2016-09-27
+City Hotel,1,150,2017,July,ITA,Corporate,244.62,2017-07-19
+City Hotel,1,148,2016,August,GBR,Offline TA/TO,190.91,2016-08-21
+City Hotel,0,83,2017,January,ITA,Direct,126.03,2017-01-08
+City Hotel,0,311,2016,March,ESP,Corporate,184.04,2016-03-14
+City Hotel,0,112,2017,July,ITA,Online TA,82.68,2017-07-24
+City Hotel,0,137,2017,February,GBR,Offline TA/TO,214.36,2017-02-14
+Resort Hotel,0,73,2017,April,DEU,Offline TA/TO,92.53,2017-04-14
+City Hotel,0,219,2017,August,USA,Direct,199.0,2017-08-21
+City Hotel,1,46,2017,May,PRT,Online TA,249.47,2017-05-20
+City Hotel,0,305,2017,March,GBR,Groups,175.49,2017-03-08
+Resort Hotel,0,283,2016,September,PRT,Online TA,169.18,2016-09-14
+Resort Hotel,1,222,2016,October,ESP,Groups,203.72,2016-10-27
+City Hotel,0,256,2016,September,ESP,Corporate,240.76,2016-09-26
+City Hotel,1,311,2017,June,FRA,Offline TA/TO,224.1,2017-06-03
+Resort Hotel,0,0,2017,June,ITA,Groups,202.5,2017-06-27
+City Hotel,0,122,2016,November,PRT,Offline TA/TO,72.37,2016-11-10
+City Hotel,0,272,2016,March,ESP,Offline TA/TO,67.13,2016-03-11
+Resort Hotel,1,310,2017,June,USA,Offline TA/TO,239.37,2017-06-24
+City Hotel,1,224,2017,January,IND,Online TA,192.59,2017-01-17
+City Hotel,0,117,2017,July,FRA,Online TA,94.94,2017-07-21
+City Hotel,1,16,2016,March,ITA,Online TA,191.57,2016-03-10
+City Hotel,0,67,2017,July,IND,Offline TA/TO,105.7,2017-07-06
+Resort Hotel,1,337,2016,April,USA,Direct,211.5,2016-04-09
+Resort Hotel,0,344,2016,February,GBR,Online TA,132.22,2016-02-25
+Resort Hotel,0,127,2016,April,FRA,Offline TA/TO,195.64,2016-04-21
+Resort Hotel,1,127,2017,April,GBR,Groups,78.04,2017-04-18
+City Hotel,0,47,2016,January,FRA,Offline TA/TO,60.12,2016-01-16
+Resort Hotel,1,30,2017,February,ESP,Groups,147.13,2017-02-14
+City Hotel,1,146,2017,April,USA,Corporate,247.06,2017-04-10
+Resort Hotel,0,296,2016,February,PRT,Direct,80.96,2016-02-29
+City Hotel,0,80,2017,June,PRT,Corporate,60.03,2017-06-27
+City Hotel,1,345,2016,March,FRA,Groups,220.27,2016-03-10
+City Hotel,0,304,2017,August,PRT,Corporate,238.32,2017-08-15
+City Hotel,0,161,2017,June,DEU,Offline TA/TO,133.84,2017-06-19
+Resort Hotel,0,234,2016,November,ITA,Online TA,97.74,2016-11-03
+City Hotel,0,37,2016,April,FRA,Corporate,141.66,2016-04-12
+Resort Hotel,0,125,2016,March,ITA,Direct,76.49,2016-03-11
+City Hotel,0,313,2016,November,PRT,Corporate,137.64,2016-11-05
+Resort Hotel,1,135,2016,May,GBR,Online TA,236.35,2016-05-17
+City Hotel,0,104,2016,December,DEU,Corporate,104.47,2016-12-17
+Resort Hotel,0,47,2016,February,USA,Direct,100.22,2016-02-22
+City Hotel,0,82,2016,September,IND,Corporate,50.71,2016-09-25
+Resort Hotel,1,279,2016,June,PRT,Direct,162.18,2016-06-01
+City Hotel,1,20,2017,January,ITA,Offline TA/TO,135.96,2017-01-08
+City Hotel,1,208,2017,July,ESP,Offline TA/TO,183.39,2017-07-27
+City Hotel,0,12,2017,February,ESP,Direct,245.24,2017-02-26
+Resort Hotel,0,136,2016,September,ESP,Online TA,210.45,2016-09-11
+Resort Hotel,0,102,2016,August,IND,Direct,224.43,2016-08-15
+Resort Hotel,0,12,2016,August,FRA,Groups,214.11,2016-08-16
+Resort Hotel,1,179,2016,October,USA,Corporate,105.72,2016-10-12
+Resort Hotel,1,91,2016,September,DEU,Online TA,237.85,2016-09-24
+City Hotel,1,223,2016,November,GBR,Groups,169.31,2016-11-17
+City Hotel,0,266,2016,January,FRA,Direct,100.94,2016-01-02
+Resort Hotel,0,319,2016,December,ITA,Online TA,63.99,2016-12-04
+Resort Hotel,0,206,2016,November,DEU,Corporate,151.42,2016-11-30
+City Hotel,0,346,2017,January,ESP,Corporate,88.37,2017-01-23
+Resort Hotel,0,146,2016,November,FRA,Groups,131.22,2016-11-07
+Resort Hotel,1,261,2016,August,IND,Offline TA/TO,143.0,2016-08-06
+City Hotel,0,47,2016,December,FRA,Direct,106.76,2016-12-09
+City Hotel,1,125,2016,February,IND,Corporate,211.31,2016-02-17
+City Hotel,0,99,2017,August,USA,Groups,141.08,2017-08-12
+Resort Hotel,0,54,2016,January,USA,Offline TA/TO,98.8,2016-01-06
+City Hotel,0,25,2017,April,FRA,Online TA,210.82,2017-04-20
+Resort Hotel,0,286,2017,June,ITA,Groups,76.67,2017-06-27
+Resort Hotel,0,243,2016,June,IND,Direct,216.11,2016-06-11
+City Hotel,1,248,2017,June,FRA,Direct,217.97,2017-06-17
+Resort Hotel,0,171,2016,October,ITA,Corporate,65.5,2016-10-05
+City Hotel,1,361,2016,June,FRA,Online TA,77.67,2016-06-05
+Resort Hotel,0,31,2017,March,FRA,Groups,131.52,2017-03-01
+Resort Hotel,0,294,2016,January,USA,Groups,230.97,2016-01-21
+City Hotel,1,214,2017,February,FRA,Groups,238.55,2017-02-03
+City Hotel,0,172,2017,February,USA,Offline TA/TO,104.59,2017-02-02
+Resort Hotel,0,13,2017,June,USA,Corporate,233.91,2017-06-30
+City Hotel,0,93,2017,April,PRT,Direct,66.79,2017-04-17
+Resort Hotel,0,194,2016,December,DEU,Groups,115.47,2016-12-11
+Resort Hotel,0,26,2017,July,ITA,Offline TA/TO,216.98,2017-07-06
+City Hotel,0,126,2016,February,FRA,Online TA,206.25,2016-02-01
+City Hotel,0,288,2016,April,FRA,Groups,97.71,2016-04-27
+Resort Hotel,1,83,2016,April,DEU,Online TA,203.38,2016-04-27
+City Hotel,0,203,2017,January,FRA,Online TA,235.78,2017-01-19
+City Hotel,0,289,2016,May,PRT,Direct,70.38,2016-05-03
+Resort Hotel,1,6,2016,December,USA,Groups,182.3,2016-12-15
+City Hotel,0,362,2017,April,ESP,Groups,136.7,2017-04-15
+City Hotel,0,315,2016,October,IND,Groups,196.76,2016-10-03
+Resort Hotel,0,125,2016,November,GBR,Direct,215.15,2016-11-26
+Resort Hotel,0,172,2017,January,PRT,Groups,98.77,2017-01-23
+Resort Hotel,1,174,2016,September,DEU,Corporate,86.37,2016-09-21
+Resort Hotel,0,43,2016,July,FRA,Groups,161.16,2016-07-14
+Resort Hotel,1,330,2017,May,IND,Groups,161.04,2017-05-02
+City Hotel,1,156,2016,September,ITA,Groups,68.61,2016-09-06
+Resort Hotel,0,180,2016,December,IND,Direct,135.1,2016-12-04
+Resort Hotel,1,161,2016,July,GBR,Corporate,100.28,2016-07-16
+City Hotel,0,301,2016,October,DEU,Online TA,88.31,2016-10-10
+City Hotel,0,7,2016,November,ESP,Direct,109.25,2016-11-05
+City Hotel,0,326,2016,May,IND,Online TA,244.86,2016-05-09
+City Hotel,0,174,2017,March,ESP,Online TA,164.81,2017-03-27
+Resort Hotel,0,205,2016,March,IND,Online TA,238.21,2016-03-07
+City Hotel,0,43,2016,November,FRA,Online TA,80.35,2016-11-07
+Resort Hotel,0,267,2016,August,USA,Groups,171.26,2016-08-19
+Resort Hotel,0,156,2017,March,PRT,Corporate,109.47,2017-03-15
+City Hotel,1,135,2016,August,GBR,Offline TA/TO,239.52,2016-08-04
+City Hotel,1,209,2016,January,IND,Corporate,84.76,2016-01-03
+Resort Hotel,1,359,2016,October,IND,Online TA,108.25,2016-10-16
+City Hotel,0,217,2016,July,GBR,Corporate,234.78,2016-07-21
+City Hotel,0,36,2016,May,PRT,Offline TA/TO,179.53,2016-05-25
+Resort Hotel,0,224,2016,October,GBR,Groups,169.01,2016-10-22
+Resort Hotel,0,276,2017,May,IND,Groups,189.95,2017-05-27
+City Hotel,0,309,2016,November,DEU,Online TA,169.61,2016-11-26
+City Hotel,0,300,2017,August,PRT,Direct,95.78,2017-08-12
+City Hotel,1,333,2017,June,IND,Direct,202.62,2017-06-15
+City Hotel,1,46,2017,May,IND,Direct,249.39,2017-05-18
+Resort Hotel,0,168,2016,June,USA,Groups,116.66,2016-06-13
+Resort Hotel,1,18,2017,July,IND,Online TA,182.52,2017-07-17
+Resort Hotel,1,263,2017,February,PRT,Corporate,100.48,2017-02-17
+Resort Hotel,1,318,2017,January,IND,Groups,132.65,2017-01-05
+City Hotel,0,224,2016,October,IND,Online TA,90.71,2016-10-21
+City Hotel,0,363,2016,September,ESP,Direct,244.63,2016-09-02
+City Hotel,1,236,2016,April,GBR,Offline TA/TO,160.45,2016-04-26
+Resort Hotel,1,212,2016,October,IND,Groups,236.53,2016-10-06
+City Hotel,1,306,2016,July,ESP,Online TA,141.36,2016-07-14
+Resort Hotel,0,259,2016,December,DEU,Online TA,204.54,2016-12-14
+Resort Hotel,0,337,2017,August,IND,Offline TA/TO,195.21,2017-08-16
+Resort Hotel,1,278,2017,July,USA,Groups,157.72,2017-07-19
+Resort Hotel,0,292,2016,September,USA,Offline TA/TO,223.92,2016-09-01
+Resort Hotel,0,197,2017,January,ESP,Groups,58.73,2017-01-25
+City Hotel,0,51,2016,December,IND,Online TA,75.25,2016-12-05
+Resort Hotel,1,38,2016,June,IND,Direct,53.07,2016-06-07
+Resort Hotel,1,168,2016,March,USA,Direct,174.65,2016-03-23
+Resort Hotel,1,120,2016,March,DEU,Offline TA/TO,224.48,2016-03-11
+City Hotel,1,227,2016,April,ESP,Direct,136.79,2016-04-12
+City Hotel,0,183,2016,October,ITA,Groups,59.2,2016-10-27
+City Hotel,0,87,2016,July,ESP,Online TA,98.84,2016-07-03
+Resort Hotel,1,73,2017,August,FRA,Groups,173.94,2017-08-20
+Resort Hotel,0,147,2017,April,ESP,Online TA,141.91,2017-04-21
+Resort Hotel,0,327,2016,November,USA,Direct,239.05,2016-11-02
+Resort Hotel,1,247,2017,January,GBR,Offline TA/TO,219.06,2017-01-28
+Resort Hotel,0,11,2016,October,USA,Direct,164.38,2016-10-29
+City Hotel,0,310,2016,February,IND,Direct,163.19,2016-02-20
+City Hotel,1,317,2016,July,DEU,Offline TA/TO,171.41,2016-07-13
+City Hotel,0,225,2016,November,PRT,Corporate,230.68,2016-11-12
+Resort Hotel,1,167,2016,October,USA,Offline TA/TO,196.47,2016-10-29
+City Hotel,0,271,2017,January,DEU,Offline TA/TO,76.43,2017-01-09
+Resort Hotel,0,173,2016,October,GBR,Groups,232.81,2016-10-29
+City Hotel,0,285,2017,February,ITA,Online TA,78.15,2017-02-10
+Resort Hotel,0,188,2017,April,DEU,Corporate,52.78,2017-04-10
+Resort Hotel,0,345,2016,April,FRA,Groups,214.48,2016-04-20
+City Hotel,0,312,2016,December,FRA,Online TA,173.91,2016-12-01
+Resort Hotel,1,59,2017,February,ESP,Online TA,231.88,2017-02-22
+City Hotel,0,120,2016,April,ESP,Groups,110.87,2016-04-09
+Resort Hotel,0,214,2017,July,ESP,Groups,124.2,2017-07-07
+City Hotel,0,16,2016,October,ITA,Offline TA/TO,216.74,2016-10-13
+Resort Hotel,1,50,2017,January,ITA,Corporate,138.94,2017-01-06
+Resort Hotel,1,232,2016,May,GBR,Offline TA/TO,62.11,2016-05-05
+City Hotel,0,289,2016,May,FRA,Online TA,60.12,2016-05-08
+City Hotel,0,168,2016,August,ESP,Corporate,167.28,2016-08-26
+City Hotel,0,276,2016,May,DEU,Offline TA/TO,105.45,2016-05-13
+City Hotel,1,183,2016,January,FRA,Corporate,182.21,2016-01-16
+Resort Hotel,1,215,2016,May,GBR,Online TA,53.16,2016-05-09
+Resort Hotel,0,231,2016,April,FRA,Corporate,139.66,2016-04-21
+City Hotel,0,154,2017,June,IND,Online TA,195.45,2017-06-17
+City Hotel,0,351,2017,March,GBR,Groups,249.72,2017-03-12
+Resort Hotel,1,33,2016,May,ESP,Direct,64.7,2016-05-31
+Resort Hotel,0,232,2016,October,USA,Online TA,126.18,2016-10-28
+City Hotel,0,110,2017,July,USA,Groups,220.56,2017-07-18
+City Hotel,0,212,2017,February,GBR,Direct,132.76,2017-02-12
+Resort Hotel,1,351,2016,June,IND,Online TA,112.5,2016-06-05
+City Hotel,1,190,2016,April,ESP,Corporate,216.35,2016-04-08
+City Hotel,0,343,2016,December,GBR,Groups,167.29,2016-12-03
+Resort Hotel,0,26,2017,March,DEU,Corporate,224.72,2017-03-09
+Resort Hotel,0,79,2016,August,IND,Offline TA/TO,120.33,2016-08-05
+City Hotel,0,142,2016,April,FRA,Groups,120.02,2016-04-27
+City Hotel,0,14,2016,September,ESP,Direct,171.8,2016-09-30
+Resort Hotel,1,73,2016,July,USA,Online TA,234.31,2016-07-04
+City Hotel,0,271,2016,April,FRA,Groups,198.19,2016-04-03
+Resort Hotel,1,166,2016,November,GBR,Online TA,140.73,2016-11-15
+City Hotel,0,139,2016,March,IND,Groups,81.48,2016-03-24
+Resort Hotel,1,262,2016,August,GBR,Direct,171.42,2016-08-08
+Resort Hotel,0,269,2017,May,DEU,Online TA,72.18,2017-05-13
+City Hotel,0,104,2016,January,DEU,Offline TA/TO,129.05,2016-01-08
+City Hotel,1,3,2016,May,IND,Groups,202.83,2016-05-02
+City Hotel,0,256,2016,August,ITA,Online TA,75.84,2016-08-23
+Resort Hotel,1,235,2016,January,GBR,Direct,222.35,2016-01-20
+Resort Hotel,0,148,2017,March,GBR,Groups,164.68,2017-03-03
+City Hotel,1,353,2017,April,ITA,Online TA,243.24,2017-04-16
+Resort Hotel,1,268,2017,February,GBR,Groups,218.9,2017-02-14
+Resort Hotel,1,39,2016,June,GBR,Corporate,199.16,2016-06-21
+City Hotel,1,120,2016,May,GBR,Offline TA/TO,231.18,2016-05-31
+Resort Hotel,0,90,2016,March,IND,Groups,89.45,2016-03-18
+Resort Hotel,0,321,2016,November,ITA,Offline TA/TO,186.23,2016-11-26
+Resort Hotel,0,140,2016,November,PRT,Direct,63.66,2016-11-06
+City Hotel,0,188,2016,February,DEU,Online TA,112.08,2016-02-28
+City Hotel,0,297,2017,April,PRT,Groups,173.0,2017-04-18
+City Hotel,0,31,2016,June,IND,Online TA,114.31,2016-06-03
+Resort Hotel,1,20,2016,June,FRA,Groups,246.48,2016-06-25
+Resort Hotel,0,190,2017,January,DEU,Groups,154.81,2017-01-07
+Resort Hotel,0,323,2016,February,ITA,Online TA,204.89,2016-02-23
+Resort Hotel,0,129,2016,October,ESP,Direct,68.9,2016-10-17
+City Hotel,1,158,2016,December,USA,Offline TA/TO,166.55,2016-12-24
+City Hotel,0,65,2016,December,GBR,Groups,111.92,2016-12-02
+Resort Hotel,0,174,2016,August,IND,Offline TA/TO,53.65,2016-08-07
+City Hotel,1,51,2016,October,PRT,Direct,250.0,2016-10-29
+City Hotel,1,354,2016,July,ESP,Groups,169.45,2016-07-04
+City Hotel,0,227,2016,August,DEU,Groups,132.17,2016-08-31
+City Hotel,1,99,2017,April,ITA,Corporate,156.8,2017-04-25
+Resort Hotel,1,257,2017,January,USA,Offline TA/TO,142.34,2017-01-26
+City Hotel,1,26,2016,September,IND,Direct,210.25,2016-09-13
+City Hotel,0,145,2016,May,GBR,Offline TA/TO,192.28,2016-05-07
+Resort Hotel,0,46,2017,March,FRA,Groups,139.86,2017-03-23
+Resort Hotel,1,257,2017,February,ITA,Offline TA/TO,236.09,2017-02-09
+Resort Hotel,1,163,2016,January,GBR,Direct,248.91,2016-01-29
+City Hotel,0,356,2017,April,ESP,Groups,77.52,2017-04-28
+Resort Hotel,0,131,2016,January,FRA,Offline TA/TO,173.07,2016-01-20
+Resort Hotel,0,62,2016,November,PRT,Offline TA/TO,72.24,2016-11-04
+Resort Hotel,0,56,2016,March,IND,Corporate,177.79,2016-03-05
+City Hotel,0,149,2016,May,USA,Online TA,176.39,2016-05-27
+Resort Hotel,0,268,2016,March,ITA,Online TA,98.11,2016-03-28
+City Hotel,0,191,2017,January,DEU,Online TA,128.09,2017-01-31
+Resort Hotel,1,297,2016,April,ITA,Offline TA/TO,207.7,2016-04-16
+City Hotel,0,350,2016,June,IND,Groups,120.46,2016-06-28
+City Hotel,1,18,2017,April,DEU,Offline TA/TO,212.3,2017-04-13
+City Hotel,0,158,2016,November,USA,Corporate,208.22,2016-11-19
+Resort Hotel,0,146,2016,July,ITA,Online TA,100.66,2016-07-14
+Resort Hotel,0,204,2017,March,IND,Groups,104.64,2017-03-23
+Resort Hotel,0,188,2017,May,DEU,Online TA,244.74,2017-05-24
+Resort Hotel,0,279,2016,July,DEU,Direct,65.79,2016-07-03
+City Hotel,0,228,2016,November,USA,Offline TA/TO,66.01,2016-11-09
+Resort Hotel,1,314,2016,December,USA,Direct,120.31,2016-12-27
+City Hotel,0,262,2017,January,ESP,Online TA,65.01,2017-01-07
+City Hotel,0,17,2017,March,ESP,Online TA,219.73,2017-03-24
+City Hotel,1,290,2017,January,PRT,Corporate,205.7,2017-01-27
+City Hotel,0,227,2017,January,GBR,Corporate,185.81,2017-01-15
+City Hotel,1,127,2016,October,GBR,Online TA,155.89,2016-10-12
+City Hotel,1,60,2017,July,DEU,Direct,149.81,2017-07-29
+Resort Hotel,0,102,2017,May,GBR,Offline TA/TO,92.91,2017-05-17
+City Hotel,0,44,2017,March,ITA,Direct,140.41,2017-03-31
+City Hotel,1,80,2016,November,ESP,Direct,160.0,2016-11-03
+City Hotel,1,121,2016,May,IND,Online TA,74.27,2016-05-22
+Resort Hotel,1,66,2017,July,GBR,Online TA,160.8,2017-07-18
+Resort Hotel,0,269,2017,May,USA,Groups,129.63,2017-05-05
+City Hotel,0,230,2016,March,IND,Corporate,75.07,2016-03-16
+Resort Hotel,0,327,2017,July,ESP,Offline TA/TO,75.67,2017-07-18
+Resort Hotel,0,265,2016,May,ESP,Direct,150.57,2016-05-07
+City Hotel,0,177,2016,August,DEU,Online TA,82.39,2016-08-18
+Resort Hotel,0,64,2016,October,DEU,Corporate,89.26,2016-10-08
+City Hotel,1,78,2017,August,ESP,Corporate,150.51,2017-08-17
+Resort Hotel,0,41,2016,January,PRT,Corporate,218.51,2016-01-30
+Resort Hotel,0,316,2017,March,PRT,Groups,180.23,2017-03-02
+Resort Hotel,1,350,2016,September,USA,Direct,178.38,2016-09-07
+Resort Hotel,1,212,2017,March,IND,Groups,64.59,2017-03-26
+City Hotel,1,176,2016,November,USA,Offline TA/TO,118.04,2016-11-22
+Resort Hotel,1,238,2016,September,GBR,Direct,153.0,2016-09-04
+Resort Hotel,1,196,2016,October,USA,Offline TA/TO,99.58,2016-10-24
+City Hotel,0,97,2016,November,ESP,Groups,212.7,2016-11-16
+Resort Hotel,1,46,2016,January,USA,Corporate,149.75,2016-01-24
+Resort Hotel,1,24,2016,December,PRT,Direct,243.34,2016-12-27
+Resort Hotel,0,146,2017,April,PRT,Online TA,169.5,2017-04-26
+Resort Hotel,1,206,2017,January,ITA,Online TA,76.79,2017-01-09
+Resort Hotel,0,283,2017,January,DEU,Online TA,60.23,2017-01-06
+Resort Hotel,0,319,2016,October,GBR,Offline TA/TO,150.85,2016-10-13
+City Hotel,0,285,2016,December,ITA,Offline TA/TO,128.78,2016-12-13
+City Hotel,1,23,2016,February,PRT,Offline TA/TO,170.49,2016-02-11
+Resort Hotel,0,310,2016,June,ESP,Direct,210.79,2016-06-01
+Resort Hotel,0,303,2016,November,ITA,Corporate,82.5,2016-11-02
+Resort Hotel,1,188,2016,January,ITA,Online TA,191.75,2016-01-18
+Resort Hotel,0,305,2016,January,IND,Direct,166.74,2016-01-28
+City Hotel,0,268,2016,June,USA,Offline TA/TO,194.28,2016-06-23
+City Hotel,0,97,2016,April,PRT,Groups,56.31,2016-04-22
+Resort Hotel,0,210,2016,July,IND,Online TA,133.76,2016-07-27
+City Hotel,0,269,2017,May,USA,Direct,153.74,2017-05-04
+City Hotel,0,181,2017,July,DEU,Corporate,141.93,2017-07-13
+Resort Hotel,1,152,2017,July,FRA,Direct,88.45,2017-07-25
+Resort Hotel,0,162,2017,May,IND,Direct,190.98,2017-05-15
+Resort Hotel,0,194,2017,July,USA,Direct,107.56,2017-07-10
+City Hotel,0,177,2016,March,IND,Direct,108.09,2016-03-21
+Resort Hotel,0,287,2016,October,DEU,Offline TA/TO,92.8,2016-10-04
+City Hotel,0,25,2016,September,FRA,Offline TA/TO,173.14,2016-09-05
+City Hotel,0,51,2017,April,ESP,Online TA,70.04,2017-04-28
+City Hotel,0,244,2017,May,FRA,Direct,131.38,2017-05-02
+Resort Hotel,1,333,2016,April,FRA,Corporate,107.08,2016-04-01
+City Hotel,1,18,2016,June,USA,Groups,232.65,2016-06-29
+City Hotel,0,19,2016,October,PRT,Direct,237.32,2016-10-23
+City Hotel,1,328,2017,April,IND,Offline TA/TO,235.69,2017-04-10
+Resort Hotel,0,83,2016,December,IND,Direct,104.57,2016-12-04
+City Hotel,0,290,2016,October,FRA,Offline TA/TO,52.82,2016-10-29
+Resort Hotel,0,205,2016,March,GBR,Offline TA/TO,215.4,2016-03-29
+City Hotel,0,133,2016,January,USA,Offline TA/TO,145.49,2016-01-07
+Resort Hotel,0,298,2016,November,PRT,Direct,200.75,2016-11-05
+Resort Hotel,1,238,2016,May,DEU,Offline TA/TO,188.55,2016-05-01
+Resort Hotel,0,353,2016,November,GBR,Direct,187.21,2016-11-14
+Resort Hotel,1,244,2016,May,ESP,Groups,172.93,2016-05-16
+Resort Hotel,0,275,2017,April,FRA,Offline TA/TO,133.17,2017-04-27
+City Hotel,0,39,2017,January,GBR,Online TA,155.1,2017-01-05
+City Hotel,1,266,2016,December,IND,Online TA,164.54,2016-12-01
+City Hotel,0,228,2017,June,PRT,Groups,193.38,2017-06-06
+City Hotel,0,286,2016,February,IND,Direct,152.65,2016-02-29
+City Hotel,0,296,2016,August,GBR,Online TA,129.19,2016-08-11
+Resort Hotel,1,35,2016,March,IND,Online TA,118.91,2016-03-02
+Resort Hotel,0,191,2017,March,USA,Groups,131.77,2017-03-06
+Resort Hotel,0,68,2017,July,ITA,Online TA,125.13,2017-07-06
+City Hotel,1,114,2016,May,PRT,Online TA,248.57,2016-05-10
+Resort Hotel,0,272,2017,March,USA,Offline TA/TO,142.6,2017-03-10
+City Hotel,1,57,2016,July,PRT,Groups,142.13,2016-07-12
+City Hotel,1,228,2016,February,PRT,Offline TA/TO,98.13,2016-02-04
+City Hotel,1,28,2016,August,ESP,Corporate,130.45,2016-08-10
+Resort Hotel,0,163,2017,August,ITA,Offline TA/TO,96.83,2017-08-12
+Resort Hotel,0,113,2017,June,USA,Direct,225.25,2017-06-17
+Resort Hotel,0,320,2016,June,USA,Corporate,62.19,2016-06-28
+Resort Hotel,0,268,2017,January,ITA,Groups,59.38,2017-01-25
+Resort Hotel,0,242,2017,July,FRA,Offline TA/TO,79.84,2017-07-04
+Resort Hotel,1,29,2017,April,USA,Groups,221.51,2017-04-19
+City Hotel,1,331,2016,December,GBR,Groups,127.68,2016-12-04
+Resort Hotel,0,26,2016,July,DEU,Groups,68.49,2016-07-14
+City Hotel,1,111,2017,July,IND,Offline TA/TO,224.72,2017-07-26
+Resort Hotel,0,97,2016,August,GBR,Groups,110.64,2016-08-04
+City Hotel,0,122,2017,February,ITA,Direct,189.13,2017-02-10
+Resort Hotel,0,133,2016,November,ITA,Corporate,143.25,2016-11-11
+Resort Hotel,0,163,2017,April,FRA,Direct,143.2,2017-04-25
+Resort Hotel,0,74,2016,August,PRT,Direct,132.79,2016-08-14
+Resort Hotel,1,194,2016,August,FRA,Groups,109.04,2016-08-23
+Resort Hotel,0,235,2017,May,ESP,Direct,101.47,2017-05-17
+City Hotel,0,277,2016,July,PRT,Corporate,77.99,2016-07-07
+City Hotel,1,3,2016,February,USA,Offline TA/TO,217.81,2016-02-19
+City Hotel,1,258,2016,August,IND,Direct,63.59,2016-08-11
+City Hotel,0,337,2017,May,IND,Online TA,173.57,2017-05-09
+City Hotel,1,271,2016,January,DEU,Corporate,156.44,2016-01-18
+Resort Hotel,0,91,2017,March,GBR,Online TA,53.43,2017-03-16
+City Hotel,0,181,2016,September,DEU,Groups,98.19,2016-09-15
+City Hotel,0,124,2017,August,FRA,Direct,124.61,2017-08-01
+City Hotel,0,47,2016,February,USA,Groups,180.75,2016-02-02
+Resort Hotel,1,359,2016,January,ESP,Online TA,160.54,2016-01-10
+Resort Hotel,0,289,2016,December,GBR,Corporate,219.07,2016-12-05
+City Hotel,0,243,2017,August,DEU,Online TA,95.95,2017-08-03
+City Hotel,1,288,2017,July,PRT,Offline TA/TO,186.89,2017-07-10
+Resort Hotel,1,364,2016,May,USA,Online TA,53.13,2016-05-27
+Resort Hotel,1,346,2017,February,ITA,Groups,82.49,2017-02-02
+City Hotel,0,256,2016,March,ITA,Online TA,208.1,2016-03-21
+City Hotel,0,309,2016,December,USA,Direct,137.42,2016-12-14
+City Hotel,0,251,2017,April,FRA,Direct,176.82,2017-04-06
+Resort Hotel,0,43,2017,January,DEU,Offline TA/TO,136.37,2017-01-24
+City Hotel,1,199,2016,June,ITA,Direct,66.41,2016-06-06
+City Hotel,0,184,2017,March,DEU,Online TA,68.3,2017-03-31
+City Hotel,0,284,2017,July,USA,Online TA,67.46,2017-07-24
+City Hotel,0,197,2016,November,PRT,Direct,67.92,2016-11-28
+Resort Hotel,1,124,2017,July,ESP,Groups,127.56,2017-07-26
+City Hotel,0,74,2017,May,GBR,Offline TA/TO,77.77,2017-05-19
+Resort Hotel,0,184,2016,March,DEU,Offline TA/TO,105.19,2016-03-19
+Resort Hotel,1,69,2016,April,DEU,Online TA,168.76,2016-04-19
+Resort Hotel,0,225,2016,December,ITA,Groups,116.44,2016-12-03
+City Hotel,0,245,2016,July,ITA,Offline TA/TO,110.09,2016-07-24
+Resort Hotel,1,294,2017,May,FRA,Direct,243.75,2017-05-17
+Resort Hotel,0,58,2017,January,FRA,Corporate,106.06,2017-01-08
+City Hotel,0,362,2017,April,FRA,Groups,186.34,2017-04-17
+Resort Hotel,1,344,2017,February,IND,Offline TA/TO,216.26,2017-02-22
+Resort Hotel,0,193,2017,March,GBR,Groups,98.4,2017-03-09
+Resort Hotel,0,278,2017,March,PRT,Direct,166.45,2017-03-04
+City Hotel,1,85,2016,December,PRT,Corporate,71.87,2016-12-29
+Resort Hotel,1,54,2017,March,PRT,Online TA,243.36,2017-03-16
+Resort Hotel,0,297,2017,July,FRA,Groups,94.4,2017-07-25
+Resort Hotel,0,77,2017,May,ITA,Online TA,128.23,2017-05-27
+Resort Hotel,0,59,2016,March,ESP,Direct,70.91,2016-03-28
+Resort Hotel,0,247,2017,June,ITA,Groups,118.61,2017-06-17
+City Hotel,0,34,2016,November,DEU,Online TA,137.63,2016-11-22
+City Hotel,0,346,2016,April,ESP,Offline TA/TO,54.52,2016-04-21
+City Hotel,1,236,2017,March,FRA,Groups,160.38,2017-03-12
+City Hotel,0,14,2017,February,FRA,Groups,87.28,2017-02-09
+Resort Hotel,0,142,2016,July,GBR,Corporate,127.77,2016-07-29
+City Hotel,0,166,2017,January,FRA,Groups,209.9,2017-01-09
+City Hotel,0,327,2017,June,ITA,Corporate,102.47,2017-06-24
+Resort Hotel,0,180,2016,December,IND,Corporate,172.26,2016-12-22
+City Hotel,0,314,2016,October,GBR,Offline TA/TO,212.75,2016-10-31
+Resort Hotel,0,191,2016,July,ESP,Corporate,73.57,2016-07-06
+Resort Hotel,1,216,2017,January,ESP,Groups,133.65,2017-01-27
+City Hotel,0,95,2016,May,ITA,Groups,160.98,2016-05-23
+City Hotel,0,69,2017,May,FRA,Groups,223.1,2017-05-11
+Resort Hotel,0,250,2017,March,ESP,Online TA,131.83,2017-03-30
+City Hotel,1,140,2016,February,FRA,Corporate,209.18,2016-02-03
+Resort Hotel,0,281,2017,May,GBR,Corporate,83.64,2017-05-22
+City Hotel,0,277,2017,January,PRT,Groups,103.58,2017-01-10
+City Hotel,1,152,2016,September,PRT,Groups,247.96,2016-09-10
+Resort Hotel,0,60,2017,March,FRA,Offline TA/TO,119.72,2017-03-25
+Resort Hotel,0,84,2017,March,ESP,Offline TA/TO,222.21,2017-03-14
+City Hotel,0,143,2017,June,ESP,Direct,211.09,2017-06-29
+Resort Hotel,1,347,2017,June,GBR,Offline TA/TO,107.87,2017-06-10
+Resort Hotel,0,359,2016,May,ESP,Offline TA/TO,233.75,2016-05-09
+City Hotel,0,250,2017,February,ESP,Corporate,192.28,2017-02-06
+Resort Hotel,1,324,2016,March,GBR,Groups,175.56,2016-03-18
+Resort Hotel,0,249,2017,April,ITA,Corporate,188.94,2017-04-10
+City Hotel,0,234,2016,April,ITA,Online TA,223.78,2016-04-05
+Resort Hotel,0,253,2016,August,DEU,Direct,93.57,2016-08-04
+Resort Hotel,0,248,2017,August,ITA,Online TA,117.55,2017-08-02
+City Hotel,0,8,2017,April,GBR,Offline TA/TO,69.91,2017-04-15
+Resort Hotel,0,103,2017,March,ESP,Direct,141.3,2017-03-14
+City Hotel,0,335,2016,April,ITA,Direct,224.88,2016-04-05
+City Hotel,0,26,2016,June,USA,Direct,124.37,2016-06-18
+City Hotel,1,0,2016,April,FRA,Groups,135.85,2016-04-07
+City Hotel,1,4,2017,March,PRT,Direct,76.54,2017-03-31
+City Hotel,1,244,2016,May,GBR,Offline TA/TO,247.63,2016-05-15
+Resort Hotel,0,160,2016,April,ITA,Direct,67.87,2016-04-15
+City Hotel,0,328,2016,May,ESP,Online TA,126.54,2016-05-16
+City Hotel,1,109,2016,December,ESP,Groups,172.06,2016-12-25
+Resort Hotel,1,71,2016,April,GBR,Corporate,221.99,2016-04-12
+Resort Hotel,0,126,2016,May,DEU,Online TA,120.31,2016-05-23
+City Hotel,0,353,2016,October,PRT,Direct,160.68,2016-10-18
+City Hotel,0,151,2017,February,PRT,Offline TA/TO,153.55,2017-02-05
+Resort Hotel,1,270,2016,March,PRT,Direct,127.18,2016-03-13
+Resort Hotel,0,215,2017,August,ITA,Corporate,76.4,2017-08-05
+City Hotel,0,8,2016,March,GBR,Online TA,202.55,2016-03-15
+Resort Hotel,0,259,2017,February,DEU,Corporate,93.15,2017-02-11
+Resort Hotel,0,275,2017,July,ESP,Direct,134.72,2017-07-03
+City Hotel,0,79,2016,July,ITA,Groups,111.98,2016-07-27
+City Hotel,0,29,2016,September,FRA,Online TA,112.03,2016-09-01
+Resort Hotel,0,158,2016,February,ESP,Online TA,73.2,2016-02-26
+City Hotel,0,254,2016,June,ITA,Corporate,191.58,2016-06-16
+Resort Hotel,1,60,2016,October,PRT,Direct,83.39,2016-10-02
+Resort Hotel,1,321,2017,August,GBR,Groups,104.4,2017-08-13
+Resort Hotel,1,85,2017,August,ITA,Offline TA/TO,152.16,2017-08-03
+Resort Hotel,0,116,2016,April,PRT,Online TA,204.67,2016-04-28
+City Hotel,0,76,2017,January,ESP,Online TA,98.91,2017-01-27
+Resort Hotel,1,138,2016,November,GBR,Corporate,94.9,2016-11-23
+Resort Hotel,0,91,2016,February,FRA,Corporate,73.88,2016-02-23
+City Hotel,1,144,2017,April,DEU,Direct,240.82,2017-04-21
+City Hotel,1,149,2016,July,DEU,Corporate,160.62,2016-07-24
+City Hotel,0,100,2017,May,FRA,Offline TA/TO,142.79,2017-05-20
+City Hotel,1,177,2017,July,PRT,Direct,236.48,2017-07-08
+City Hotel,1,53,2016,November,FRA,Corporate,201.79,2016-11-10
+City Hotel,0,364,2016,May,DEU,Online TA,133.96,2016-05-25
+City Hotel,0,211,2017,June,ITA,Groups,234.25,2017-06-16
+City Hotel,0,38,2017,February,PRT,Groups,166.15,2017-02-07
+City Hotel,1,201,2016,November,ITA,Direct,97.35,2016-11-18
+Resort Hotel,1,69,2016,July,GBR,Offline TA/TO,104.39,2016-07-26
+City Hotel,0,61,2017,February,ITA,Offline TA/TO,82.87,2017-02-20
+Resort Hotel,1,46,2016,May,ESP,Direct,111.66,2016-05-02
+City Hotel,0,46,2016,May,FRA,Direct,93.0,2016-05-31
+Resort Hotel,0,89,2016,September,PRT,Groups,152.69,2016-09-23
+Resort Hotel,0,236,2016,April,GBR,Offline TA/TO,161.19,2016-04-06
+City Hotel,0,66,2016,August,FRA,Groups,52.39,2016-08-15
+Resort Hotel,0,298,2016,March,DEU,Online TA,187.26,2016-03-27
+City Hotel,1,65,2017,March,GBR,Direct,249.43,2017-03-30
+City Hotel,0,293,2016,June,USA,Groups,58.54,2016-06-21
+Resort Hotel,0,181,2016,June,FRA,Offline TA/TO,55.9,2016-06-25
+Resort Hotel,0,314,2016,February,FRA,Direct,105.97,2016-02-05
+Resort Hotel,0,44,2016,March,DEU,Groups,132.4,2016-03-03
+City Hotel,0,127,2017,June,PRT,Groups,133.85,2017-06-22
+Resort Hotel,0,289,2016,December,ITA,Groups,145.94,2016-12-18
+Resort Hotel,0,15,2016,August,DEU,Online TA,85.96,2016-08-12
+Resort Hotel,0,81,2016,August,GBR,Offline TA/TO,155.89,2016-08-26
+City Hotel,0,112,2016,February,USA,Direct,103.31,2016-02-27
+City Hotel,0,302,2017,January,PRT,Direct,85.22,2017-01-02
+City Hotel,1,277,2017,May,DEU,Offline TA/TO,162.62,2017-05-19
+Resort Hotel,1,10,2016,August,IND,Online TA,57.59,2016-08-12
+Resort Hotel,1,174,2016,May,ESP,Direct,233.58,2016-05-13
+City Hotel,0,56,2016,May,ITA,Online TA,54.38,2016-05-25
+Resort Hotel,0,51,2017,August,ITA,Direct,190.91,2017-08-23
+Resort Hotel,1,327,2017,March,IND,Direct,77.29,2017-03-23
+City Hotel,0,114,2016,December,ESP,Groups,191.44,2016-12-31
+Resort Hotel,1,0,2016,June,USA,Corporate,196.8,2016-06-30
+City Hotel,0,327,2016,August,GBR,Groups,86.42,2016-08-14
+City Hotel,1,163,2016,December,ESP,Online TA,116.23,2016-12-21
+Resort Hotel,1,354,2016,September,GBR,Direct,139.33,2016-09-12
+Resort Hotel,0,197,2016,February,IND,Groups,207.4,2016-02-19
+City Hotel,0,179,2017,January,USA,Online TA,226.91,2017-01-22
+Resort Hotel,0,83,2016,August,IND,Online TA,207.75,2016-08-18
+City Hotel,0,37,2016,April,ITA,Offline TA/TO,108.98,2016-04-17
+Resort Hotel,1,173,2016,April,IND,Online TA,82.18,2016-04-05
+Resort Hotel,1,80,2017,March,PRT,Online TA,238.49,2017-03-20
+Resort Hotel,1,276,2017,July,DEU,Direct,91.11,2017-07-21
+Resort Hotel,1,281,2017,August,IND,Offline TA/TO,97.51,2017-08-08
+City Hotel,0,338,2016,October,IND,Offline TA/TO,122.17,2016-10-28
+City Hotel,1,41,2016,October,IND,Online TA,55.15,2016-10-25
+Resort Hotel,0,46,2016,September,USA,Offline TA/TO,206.98,2016-09-28
+Resort Hotel,1,22,2017,April,DEU,Groups,227.1,2017-04-01
+Resort Hotel,0,31,2017,July,ESP,Online TA,102.68,2017-07-31
+City Hotel,0,301,2017,February,FRA,Corporate,183.63,2017-02-27
+City Hotel,0,274,2017,March,IND,Corporate,218.16,2017-03-04
+City Hotel,1,257,2016,February,ESP,Online TA,145.25,2016-02-05
+Resort Hotel,0,98,2016,August,ESP,Online TA,84.58,2016-08-04
+Resort Hotel,0,321,2016,July,ESP,Corporate,65.67,2016-07-25
+Resort Hotel,0,44,2016,March,USA,Corporate,113.95,2016-03-09
+Resort Hotel,0,234,2017,June,PRT,Corporate,160.41,2017-06-16
+Resort Hotel,1,301,2017,August,GBR,Online TA,72.5,2017-08-03
+City Hotel,0,210,2016,December,DEU,Groups,207.15,2016-12-18
+Resort Hotel,0,141,2016,June,USA,Offline TA/TO,164.4,2016-06-25
+Resort Hotel,0,353,2016,December,FRA,Online TA,57.76,2016-12-05
+Resort Hotel,0,172,2016,January,DEU,Direct,234.17,2016-01-21
+Resort Hotel,0,116,2016,April,ESP,Direct,218.57,2016-04-10
+Resort Hotel,1,309,2017,March,GBR,Offline TA/TO,204.81,2017-03-02
+Resort Hotel,0,264,2017,May,ITA,Online TA,92.28,2017-05-11
+City Hotel,0,69,2017,February,PRT,Offline TA/TO,63.12,2017-02-17
+City Hotel,1,127,2016,February,PRT,Groups,225.04,2016-02-29
+City Hotel,0,188,2016,October,IND,Corporate,233.61,2016-10-07
+Resort Hotel,1,123,2016,February,ITA,Groups,177.08,2016-02-01
+Resort Hotel,0,282,2017,August,ITA,Direct,85.52,2017-08-23
+City Hotel,1,145,2016,April,PRT,Groups,217.53,2016-04-02
+City Hotel,0,113,2016,August,FRA,Offline TA/TO,82.58,2016-08-07
+Resort Hotel,0,242,2016,January,ESP,Offline TA/TO,180.32,2016-01-10
+City Hotel,0,364,2016,November,DEU,Groups,94.75,2016-11-08
+Resort Hotel,0,238,2016,August,DEU,Corporate,220.32,2016-08-11
+Resort Hotel,1,287,2017,January,DEU,Direct,166.9,2017-01-18
+City Hotel,1,327,2016,October,ITA,Direct,146.35,2016-10-10
+Resort Hotel,0,96,2016,November,ESP,Corporate,181.22,2016-11-01
+City Hotel,0,338,2017,February,ITA,Offline TA/TO,229.94,2017-02-17
+City Hotel,0,214,2016,September,USA,Groups,181.08,2016-09-22
+City Hotel,0,175,2016,July,FRA,Corporate,166.6,2016-07-13
+Resort Hotel,0,153,2017,June,ESP,Corporate,231.31,2017-06-03
+City Hotel,0,286,2016,September,ESP,Direct,108.76,2016-09-21
+City Hotel,1,215,2016,November,ITA,Direct,94.45,2016-11-10
+Resort Hotel,0,240,2016,April,PRT,Corporate,167.11,2016-04-30
+City Hotel,1,348,2016,May,USA,Corporate,144.44,2016-05-02
+Resort Hotel,0,70,2016,June,FRA,Direct,132.62,2016-06-03
+Resort Hotel,0,73,2017,April,ITA,Offline TA/TO,247.44,2017-04-13
+City Hotel,0,160,2016,June,PRT,Online TA,147.52,2016-06-30
+Resort Hotel,0,295,2016,June,ESP,Groups,104.71,2016-06-21
+City Hotel,0,206,2017,March,USA,Groups,75.88,2017-03-15
+Resort Hotel,0,7,2017,January,ITA,Corporate,50.93,2017-01-17
+City Hotel,1,115,2016,September,ITA,Direct,53.58,2016-09-11
+City Hotel,0,85,2016,November,GBR,Online TA,70.54,2016-11-09
+Resort Hotel,0,305,2017,June,ITA,Groups,239.69,2017-06-16
+City Hotel,0,96,2017,January,ESP,Groups,118.55,2017-01-02
+City Hotel,0,108,2016,May,PRT,Corporate,95.68,2016-05-14
+City Hotel,0,192,2016,February,DEU,Corporate,74.63,2016-02-08
+City Hotel,1,334,2016,April,PRT,Online TA,168.78,2016-04-20
+City Hotel,0,129,2017,July,IND,Offline TA/TO,133.36,2017-07-14
+City Hotel,0,215,2016,November,GBR,Corporate,189.04,2016-11-04
+Resort Hotel,0,53,2017,March,GBR,Direct,174.56,2017-03-04
+City Hotel,0,134,2016,July,FRA,Direct,206.95,2016-07-23
+Resort Hotel,1,106,2017,May,IND,Direct,109.07,2017-05-23
+City Hotel,0,293,2016,April,IND,Offline TA/TO,50.55,2016-04-23
+City Hotel,1,131,2016,April,FRA,Groups,205.91,2016-04-13
+Resort Hotel,1,20,2016,June,DEU,Direct,102.83,2016-06-27
+Resort Hotel,1,4,2016,February,ESP,Offline TA/TO,135.2,2016-02-16
+Resort Hotel,0,47,2016,October,ITA,Direct,121.51,2016-10-01
+City Hotel,0,139,2017,April,USA,Groups,72.77,2017-04-12
+Resort Hotel,0,67,2016,April,PRT,Offline TA/TO,179.77,2016-04-25
+City Hotel,0,347,2017,August,IND,Offline TA/TO,133.21,2017-08-05
+Resort Hotel,0,247,2016,May,IND,Online TA,205.83,2016-05-13
+Resort Hotel,1,6,2016,November,FRA,Direct,138.14,2016-11-17
+City Hotel,0,177,2017,May,USA,Offline TA/TO,136.57,2017-05-08
+City Hotel,0,240,2017,June,IND,Offline TA/TO,52.33,2017-06-01
+City Hotel,1,142,2016,December,PRT,Corporate,200.29,2016-12-04
+City Hotel,1,40,2016,August,IND,Groups,160.1,2016-08-28
+Resort Hotel,0,60,2016,November,IND,Online TA,67.6,2016-11-19
+City Hotel,1,0,2017,July,GBR,Corporate,130.69,2017-07-16
+Resort Hotel,0,174,2017,April,ITA,Online TA,228.02,2017-04-12
+City Hotel,1,336,2017,April,ITA,Groups,218.86,2017-04-29
+City Hotel,0,174,2016,January,ITA,Direct,69.49,2016-01-03
+Resort Hotel,1,252,2016,June,ESP,Groups,190.42,2016-06-17
+City Hotel,1,201,2016,May,FRA,Groups,100.86,2016-05-03
+City Hotel,1,23,2017,February,GBR,Groups,193.36,2017-02-28
+Resort Hotel,0,255,2016,May,PRT,Corporate,181.69,2016-05-17
+City Hotel,1,247,2017,August,ESP,Corporate,160.65,2017-08-22
+City Hotel,1,336,2017,January,ITA,Corporate,196.1,2017-01-31
+Resort Hotel,0,140,2016,September,USA,Direct,133.73,2016-09-11
+Resort Hotel,1,308,2017,February,DEU,Corporate,140.57,2017-02-26
+Resort Hotel,0,102,2016,August,FRA,Corporate,192.37,2016-08-10
+Resort Hotel,0,363,2016,May,ESP,Corporate,187.32,2016-05-15
+Resort Hotel,0,245,2017,July,USA,Corporate,192.07,2017-07-29
+Resort Hotel,1,267,2016,January,GBR,Online TA,225.5,2016-01-14
+Resort Hotel,0,136,2016,July,ESP,Direct,79.07,2016-07-23
+Resort Hotel,1,104,2016,October,PRT,Direct,79.29,2016-10-29
+Resort Hotel,0,114,2017,July,USA,Offline TA/TO,70.5,2017-07-29
+Resort Hotel,1,198,2017,January,USA,Direct,188.59,2017-01-25
+City Hotel,1,115,2017,March,ITA,Corporate,52.59,2017-03-29
+City Hotel,0,229,2016,October,ESP,Online TA,205.23,2016-10-28
+City Hotel,0,193,2016,May,PRT,Groups,242.5,2016-05-02
+Resort Hotel,1,130,2017,August,PRT,Direct,161.32,2017-08-21
+Resort Hotel,1,165,2016,June,PRT,Corporate,191.94,2016-06-06
+Resort Hotel,0,37,2017,January,ITA,Corporate,148.11,2017-01-01
+City Hotel,0,81,2017,June,USA,Corporate,241.4,2017-06-01
+Resort Hotel,1,339,2016,August,ITA,Direct,68.39,2016-08-06
+Resort Hotel,0,243,2017,June,PRT,Online TA,108.71,2017-06-27
+Resort Hotel,0,20,2016,September,ITA,Groups,139.13,2016-09-06
+City Hotel,0,12,2016,October,ITA,Corporate,127.18,2016-10-16
+Resort Hotel,1,164,2016,July,GBR,Online TA,147.36,2016-07-16
+City Hotel,0,3,2017,June,GBR,Offline TA/TO,244.33,2017-06-30
+City Hotel,1,105,2016,April,USA,Online TA,222.99,2016-04-16
+City Hotel,0,44,2016,February,GBR,Online TA,54.75,2016-02-08
+City Hotel,0,116,2017,August,DEU,Groups,208.84,2017-08-11
+Resort Hotel,1,8,2016,November,USA,Online TA,140.23,2016-11-19
+City Hotel,0,23,2017,August,GBR,Direct,178.28,2017-08-22
+City Hotel,0,144,2016,March,IND,Groups,107.97,2016-03-29
+Resort Hotel,1,273,2016,June,FRA,Offline TA/TO,214.42,2016-06-09
+Resort Hotel,0,324,2016,October,ESP,Direct,209.35,2016-10-29
+Resort Hotel,1,72,2017,July,GBR,Online TA,241.48,2017-07-22
+City Hotel,1,43,2017,July,DEU,Offline TA/TO,164.54,2017-07-14
+Resort Hotel,0,72,2017,June,ESP,Offline TA/TO,92.35,2017-06-08
+City Hotel,1,92,2016,April,PRT,Corporate,173.38,2016-04-27
+Resort Hotel,1,128,2016,March,GBR,Offline TA/TO,178.93,2016-03-09
+Resort Hotel,1,51,2016,August,DEU,Corporate,240.31,2016-08-28
+City Hotel,1,168,2017,April,DEU,Corporate,230.02,2017-04-06
+City Hotel,1,219,2016,November,ESP,Online TA,163.11,2016-11-19
+Resort Hotel,1,141,2017,March,ITA,Offline TA/TO,99.24,2017-03-22
+Resort Hotel,0,156,2017,January,IND,Corporate,225.58,2017-01-02
+City Hotel,0,71,2016,October,FRA,Direct,85.15,2016-10-14
+City Hotel,0,323,2017,June,PRT,Corporate,195.49,2017-06-03
+Resort Hotel,1,282,2016,February,DEU,Corporate,203.84,2016-02-07
+Resort Hotel,1,114,2017,February,DEU,Offline TA/TO,180.78,2017-02-05
+Resort Hotel,1,257,2017,January,PRT,Offline TA/TO,150.22,2017-01-07
+City Hotel,1,91,2016,June,ESP,Groups,201.44,2016-06-12
+Resort Hotel,0,32,2016,August,DEU,Direct,58.08,2016-08-25
+City Hotel,1,198,2017,January,IND,Groups,58.56,2017-01-04
+City Hotel,0,360,2016,April,DEU,Direct,57.98,2016-04-15
+City Hotel,0,264,2016,March,DEU,Groups,125.33,2016-03-20
+City Hotel,1,249,2016,December,IND,Corporate,153.27,2016-12-19
+City Hotel,1,117,2016,June,GBR,Corporate,150.37,2016-06-18
+Resort Hotel,1,308,2017,January,GBR,Offline TA/TO,92.3,2017-01-05
+Resort Hotel,0,345,2017,May,IND,Groups,212.23,2017-05-08
+City Hotel,0,11,2017,February,FRA,Online TA,168.16,2017-02-24
+City Hotel,1,20,2017,June,ESP,Online TA,164.7,2017-06-08
+City Hotel,1,306,2017,February,PRT,Direct,101.65,2017-02-19
+City Hotel,0,246,2017,April,ESP,Offline TA/TO,93.32,2017-04-27
+Resort Hotel,0,319,2016,July,DEU,Offline TA/TO,170.17,2016-07-05
+Resort Hotel,0,117,2016,March,USA,Groups,234.47,2016-03-11
+City Hotel,1,350,2017,May,USA,Offline TA/TO,71.71,2017-05-31
+City Hotel,0,272,2016,February,GBR,Online TA,85.48,2016-02-09
+Resort Hotel,0,0,2017,July,USA,Corporate,181.88,2017-07-06
+Resort Hotel,1,219,2017,June,FRA,Groups,124.08,2017-06-26
+Resort Hotel,0,50,2017,August,USA,Offline TA/TO,120.1,2017-08-12
+Resort Hotel,1,145,2016,March,USA,Direct,145.43,2016-03-26
+City Hotel,0,295,2016,January,GBR,Corporate,51.09,2016-01-08
+City Hotel,1,209,2016,November,ITA,Online TA,125.01,2016-11-19
+City Hotel,0,274,2016,September,USA,Corporate,135.21,2016-09-24
+Resort Hotel,0,104,2017,February,USA,Corporate,172.38,2017-02-10
+Resort Hotel,0,129,2017,May,DEU,Corporate,85.74,2017-05-10
+Resort Hotel,1,337,2016,May,GBR,Offline TA/TO,204.84,2016-05-21
+Resort Hotel,0,109,2016,April,USA,Direct,206.62,2016-04-12
+City Hotel,0,46,2016,January,ESP,Groups,82.15,2016-01-06
+Resort Hotel,1,40,2017,January,PRT,Groups,67.63,2017-01-14
+Resort Hotel,0,89,2016,February,IND,Groups,172.79,2016-02-28
+City Hotel,0,146,2017,June,FRA,Online TA,90.34,2017-06-14
+City Hotel,0,122,2017,January,PRT,Offline TA/TO,173.04,2017-01-03
+City Hotel,0,342,2016,December,USA,Groups,249.36,2016-12-27
+City Hotel,0,46,2016,March,DEU,Corporate,153.55,2016-03-11
+Resort Hotel,0,310,2016,August,FRA,Groups,119.5,2016-08-19
+Resort Hotel,1,259,2017,February,GBR,Corporate,164.98,2017-02-20
+City Hotel,1,262,2016,April,DEU,Corporate,150.63,2016-04-29
+Resort Hotel,0,247,2017,July,FRA,Direct,188.84,2017-07-30
+Resort Hotel,0,246,2016,January,GBR,Direct,186.32,2016-01-29
+City Hotel,0,346,2016,August,FRA,Direct,126.53,2016-08-13
+Resort Hotel,0,358,2016,January,DEU,Offline TA/TO,241.09,2016-01-10
+Resort Hotel,0,38,2016,December,ESP,Groups,68.6,2016-12-16
+Resort Hotel,0,93,2016,October,FRA,Groups,120.71,2016-10-02
+City Hotel,1,105,2016,September,FRA,Offline TA/TO,96.97,2016-09-28
+City Hotel,1,61,2016,April,GBR,Groups,217.27,2016-04-19
+City Hotel,0,246,2016,February,ITA,Corporate,202.85,2016-02-13
+Resort Hotel,0,140,2017,August,IND,Offline TA/TO,148.47,2017-08-11
+Resort Hotel,0,27,2016,May,USA,Groups,129.58,2016-05-11
+City Hotel,1,234,2016,June,GBR,Corporate,150.5,2016-06-27
+Resort Hotel,1,194,2016,August,GBR,Direct,113.13,2016-08-03
+Resort Hotel,1,134,2017,July,FRA,Direct,172.56,2017-07-15
+Resort Hotel,1,255,2016,July,USA,Offline TA/TO,241.71,2016-07-07
+Resort Hotel,1,143,2017,February,IND,Offline TA/TO,190.14,2017-02-14
+City Hotel,0,138,2016,April,FRA,Corporate,245.85,2016-04-12
+Resort Hotel,1,242,2016,June,PRT,Offline TA/TO,221.26,2016-06-02
+Resort Hotel,0,273,2017,June,ITA,Groups,149.92,2017-06-13
+Resort Hotel,0,203,2016,February,GBR,Offline TA/TO,100.19,2016-02-18
+City Hotel,1,230,2016,April,ITA,Direct,93.09,2016-04-08
+Resort Hotel,0,176,2016,September,PRT,Groups,122.06,2016-09-20
+City Hotel,0,295,2016,July,ESP,Direct,120.22,2016-07-22
+Resort Hotel,0,40,2017,April,USA,Corporate,115.02,2017-04-02
+Resort Hotel,0,327,2016,June,ITA,Groups,142.75,2016-06-20
+Resort Hotel,1,175,2016,June,FRA,Direct,219.78,2016-06-14
+Resort Hotel,0,138,2017,February,IND,Direct,180.6,2017-02-08
+Resort Hotel,1,64,2016,January,FRA,Direct,132.8,2016-01-24
+City Hotel,0,32,2016,April,IND,Corporate,92.11,2016-04-07
+City Hotel,0,53,2016,March,DEU,Corporate,55.27,2016-03-26
+City Hotel,0,158,2017,February,FRA,Offline TA/TO,66.86,2017-02-03
+Resort Hotel,1,87,2017,June,PRT,Online TA,138.63,2017-06-23
+Resort Hotel,1,239,2017,May,DEU,Corporate,222.07,2017-05-02
+Resort Hotel,0,90,2017,July,IND,Corporate,77.02,2017-07-06
+Resort Hotel,0,177,2016,November,IND,Corporate,154.69,2016-11-13
+City Hotel,1,211,2017,January,DEU,Offline TA/TO,210.94,2017-01-09
+Resort Hotel,0,176,2016,May,DEU,Groups,52.11,2016-05-19
+City Hotel,0,153,2017,May,PRT,Groups,187.55,2017-05-03
+Resort Hotel,0,191,2017,July,FRA,Groups,169.4,2017-07-15
+Resort Hotel,1,193,2017,February,FRA,Direct,128.95,2017-02-03
+City Hotel,1,145,2016,October,DEU,Groups,134.45,2016-10-05
+City Hotel,1,56,2016,October,IND,Corporate,220.7,2016-10-23
+Resort Hotel,0,164,2016,July,PRT,Offline TA/TO,104.43,2016-07-11
+City Hotel,1,144,2016,April,DEU,Offline TA/TO,243.94,2016-04-14
+Resort Hotel,1,7,2016,June,IND,Offline TA/TO,195.42,2016-06-03
+Resort Hotel,0,190,2017,May,IND,Online TA,134.05,2017-05-25
+Resort Hotel,0,28,2016,May,DEU,Groups,66.04,2016-05-29
+City Hotel,1,195,2016,September,PRT,Online TA,158.64,2016-09-13
+City Hotel,0,17,2016,September,FRA,Groups,126.96,2016-09-10
+City Hotel,0,199,2017,April,DEU,Direct,154.23,2017-04-29
+City Hotel,1,266,2017,July,GBR,Direct,175.83,2017-07-16
+Resort Hotel,1,341,2016,February,FRA,Online TA,177.7,2016-02-23
+City Hotel,1,141,2016,June,GBR,Groups,176.58,2016-06-20
+City Hotel,1,352,2017,May,ESP,Direct,51.79,2017-05-01
+City Hotel,0,320,2016,December,PRT,Online TA,99.74,2016-12-12
+Resort Hotel,0,64,2016,April,IND,Offline TA/TO,178.91,2016-04-19
+Resort Hotel,0,224,2016,December,FRA,Online TA,246.34,2016-12-21
+Resort Hotel,1,248,2016,February,IND,Corporate,121.63,2016-02-10
+Resort Hotel,0,95,2017,August,ITA,Direct,158.55,2017-08-03
+Resort Hotel,0,82,2017,July,GBR,Corporate,105.06,2017-07-21
+City Hotel,0,187,2017,July,IND,Online TA,139.88,2017-07-08
+Resort Hotel,0,317,2017,January,FRA,Direct,196.73,2017-01-07
+City Hotel,0,97,2017,January,IND,Corporate,181.66,2017-01-31
+City Hotel,1,56,2016,November,GBR,Corporate,172.61,2016-11-25
+City Hotel,0,16,2016,July,FRA,Online TA,58.76,2016-07-01
+Resort Hotel,1,336,2017,February,IND,Corporate,88.32,2017-02-01
+Resort Hotel,1,6,2016,March,FRA,Groups,59.82,2016-03-13
+City Hotel,0,285,2017,January,USA,Direct,143.61,2017-01-04
+City Hotel,1,36,2016,February,DEU,Online TA,214.73,2016-02-11
+City Hotel,1,272,2016,August,USA,Offline TA/TO,242.12,2016-08-24
+City Hotel,1,285,2016,July,USA,Online TA,155.24,2016-07-02
+Resort Hotel,0,53,2017,March,ESP,Offline TA/TO,184.9,2017-03-13
+Resort Hotel,0,307,2017,June,IND,Direct,150.94,2017-06-30
+Resort Hotel,0,211,2017,January,USA,Direct,160.02,2017-01-15
+City Hotel,1,130,2017,July,ITA,Groups,162.63,2017-07-17
+Resort Hotel,1,145,2016,February,PRT,Corporate,241.96,2016-02-05
+City Hotel,1,113,2016,November,FRA,Direct,248.68,2016-11-03
+City Hotel,0,283,2016,October,ESP,Online TA,204.3,2016-10-09
+City Hotel,1,187,2016,September,FRA,Offline TA/TO,142.07,2016-09-28
+Resort Hotel,1,291,2017,February,FRA,Online TA,212.21,2017-02-13
+Resort Hotel,1,48,2017,August,DEU,Online TA,208.58,2017-08-13
+Resort Hotel,1,178,2016,December,USA,Groups,65.7,2016-12-08
+City Hotel,1,324,2016,January,USA,Online TA,223.96,2016-01-12
+Resort Hotel,1,76,2017,August,ITA,Corporate,154.88,2017-08-01
+City Hotel,0,228,2017,February,GBR,Offline TA/TO,80.64,2017-02-06
+Resort Hotel,0,172,2016,May,GBR,Groups,107.96,2016-05-15
+City Hotel,1,256,2017,February,USA,Offline TA/TO,159.63,2017-02-12
+City Hotel,1,333,2017,February,FRA,Corporate,146.18,2017-02-08
+City Hotel,1,165,2017,March,GBR,Online TA,98.46,2017-03-16
+Resort Hotel,0,176,2016,November,PRT,Direct,134.71,2016-11-24
+City Hotel,0,319,2017,March,ESP,Groups,247.53,2017-03-28
+City Hotel,1,79,2017,January,GBR,Online TA,234.84,2017-01-17
+City Hotel,0,147,2016,May,PRT,Direct,98.61,2016-05-31
+City Hotel,0,107,2016,December,FRA,Offline TA/TO,111.02,2016-12-05
+Resort Hotel,0,355,2016,May,PRT,Groups,159.76,2016-05-24
+City Hotel,1,356,2016,July,DEU,Online TA,101.09,2016-07-24
+Resort Hotel,1,338,2017,February,DEU,Direct,180.95,2017-02-01
+City Hotel,0,118,2017,January,USA,Corporate,53.82,2017-01-30
+City Hotel,0,45,2017,June,ESP,Offline TA/TO,230.77,2017-06-28
+Resort Hotel,0,126,2016,February,DEU,Direct,162.14,2016-02-10
+Resort Hotel,1,350,2016,December,ITA,Direct,128.68,2016-12-21
+Resort Hotel,0,141,2017,May,PRT,Direct,97.24,2017-05-28
+Resort Hotel,0,284,2016,January,DEU,Offline TA/TO,228.08,2016-01-31
+City Hotel,0,44,2016,May,USA,Corporate,118.36,2016-05-20
+City Hotel,0,159,2017,March,ITA,Groups,133.47,2017-03-12
+City Hotel,1,350,2017,July,FRA,Offline TA/TO,91.35,2017-07-08
+Resort Hotel,0,220,2016,May,ESP,Corporate,187.71,2016-05-18
+City Hotel,0,94,2016,May,ITA,Offline TA/TO,113.5,2016-05-01
+City Hotel,0,210,2017,February,DEU,Groups,203.09,2017-02-27
+Resort Hotel,1,94,2016,May,PRT,Corporate,80.39,2016-05-14
+Resort Hotel,0,118,2016,August,PRT,Direct,171.12,2016-08-25
+City Hotel,0,309,2017,May,IND,Direct,187.63,2017-05-29
+City Hotel,0,83,2016,May,FRA,Offline TA/TO,220.43,2016-05-20
+City Hotel,0,211,2016,October,FRA,Offline TA/TO,131.72,2016-10-03
+City Hotel,0,315,2017,March,IND,Direct,63.23,2017-03-25
+Resort Hotel,1,311,2016,February,USA,Direct,227.52,2016-02-12
+Resort Hotel,0,268,2017,July,PRT,Corporate,172.3,2017-07-03
+City Hotel,0,125,2016,February,USA,Online TA,140.32,2016-02-13
+Resort Hotel,0,97,2016,February,DEU,Groups,153.23,2016-02-20
+Resort Hotel,0,236,2016,October,ESP,Groups,226.88,2016-10-19
+Resort Hotel,1,72,2017,June,IND,Groups,172.63,2017-06-13
+City Hotel,1,356,2017,August,ESP,Groups,194.53,2017-08-22
+Resort Hotel,1,302,2017,April,FRA,Groups,114.69,2017-04-09
+City Hotel,0,63,2016,June,GBR,Online TA,100.02,2016-06-16
+Resort Hotel,1,261,2017,January,ESP,Groups,176.81,2017-01-28
+Resort Hotel,1,289,2016,December,ESP,Offline TA/TO,58.78,2016-12-09
+City Hotel,0,157,2017,March,DEU,Groups,85.77,2017-03-05
+Resort Hotel,1,103,2016,May,PRT,Corporate,175.29,2016-05-14
+Resort Hotel,0,278,2017,May,PRT,Corporate,52.44,2017-05-25
+Resort Hotel,0,232,2017,May,USA,Groups,97.58,2017-05-02
+City Hotel,1,142,2017,July,FRA,Online TA,170.24,2017-07-14
+City Hotel,0,74,2016,February,PRT,Corporate,79.65,2016-02-07
+Resort Hotel,1,213,2016,April,ESP,Offline TA/TO,116.22,2016-04-21
+Resort Hotel,0,287,2017,August,ESP,Groups,172.22,2017-08-09
+Resort Hotel,1,165,2016,November,ITA,Groups,236.3,2016-11-02
+City Hotel,0,149,2016,March,IND,Offline TA/TO,201.69,2016-03-07
+City Hotel,1,211,2017,June,FRA,Offline TA/TO,188.92,2017-06-23
+City Hotel,0,44,2017,June,IND,Corporate,71.86,2017-06-25
+Resort Hotel,0,269,2016,September,ITA,Offline TA/TO,135.41,2016-09-22
+Resort Hotel,0,92,2017,May,FRA,Direct,153.94,2017-05-19
+City Hotel,1,106,2016,April,USA,Groups,50.32,2016-04-30
+City Hotel,0,5,2016,August,FRA,Direct,116.76,2016-08-05
+Resort Hotel,1,281,2017,June,ITA,Online TA,208.04,2017-06-02
+City Hotel,1,315,2017,August,PRT,Offline TA/TO,187.17,2017-08-05
+City Hotel,0,242,2017,May,PRT,Offline TA/TO,116.1,2017-05-05
+Resort Hotel,0,171,2017,July,IND,Groups,81.08,2017-07-03
+City Hotel,1,284,2016,November,PRT,Offline TA/TO,217.02,2016-11-19
+Resort Hotel,0,33,2016,December,ESP,Direct,209.91,2016-12-28
+City Hotel,0,84,2017,July,USA,Offline TA/TO,117.83,2017-07-01
+City Hotel,0,363,2016,November,PRT,Direct,222.92,2016-11-18
+Resort Hotel,0,231,2017,January,DEU,Offline TA/TO,67.36,2017-01-15
+Resort Hotel,0,103,2016,February,GBR,Groups,85.0,2016-02-08
+City Hotel,0,97,2016,June,ITA,Groups,209.81,2016-06-06
+Resort Hotel,1,264,2016,April,ESP,Offline TA/TO,205.11,2016-04-10
+City Hotel,0,59,2017,June,PRT,Direct,141.87,2017-06-18
+City Hotel,0,170,2016,March,IND,Online TA,187.41,2016-03-30
+City Hotel,0,11,2016,November,DEU,Offline TA/TO,154.12,2016-11-15
+Resort Hotel,0,163,2017,June,IND,Online TA,90.11,2017-06-29
+Resort Hotel,1,318,2016,January,GBR,Offline TA/TO,79.86,2016-01-16
+Resort Hotel,1,293,2016,October,FRA,Offline TA/TO,159.87,2016-10-17
+City Hotel,0,227,2017,July,PRT,Offline TA/TO,112.28,2017-07-07
+City Hotel,0,196,2016,April,PRT,Online TA,144.15,2016-04-18
+Resort Hotel,0,315,2017,April,ITA,Direct,128.38,2017-04-01
+Resort Hotel,0,40,2017,June,IND,Corporate,213.49,2017-06-30
+City Hotel,0,49,2017,April,IND,Direct,68.58,2017-04-24
+Resort Hotel,0,315,2016,May,DEU,Direct,144.11,2016-05-27
+Resort Hotel,0,166,2016,December,IND,Groups,86.67,2016-12-04
+City Hotel,1,236,2017,May,ESP,Direct,63.07,2017-05-05
+Resort Hotel,1,207,2016,April,GBR,Direct,170.89,2016-04-15
+City Hotel,0,302,2017,February,USA,Offline TA/TO,208.49,2017-02-14
+City Hotel,0,33,2017,January,ITA,Offline TA/TO,159.59,2017-01-28
+Resort Hotel,1,278,2016,December,FRA,Offline TA/TO,206.86,2016-12-16
+City Hotel,0,58,2017,May,IND,Direct,197.87,2017-05-13
+City Hotel,1,35,2017,February,GBR,Corporate,214.4,2017-02-19
+Resort Hotel,0,46,2016,March,FRA,Offline TA/TO,115.48,2016-03-03
+City Hotel,0,272,2017,April,DEU,Groups,201.42,2017-04-08
+Resort Hotel,0,153,2016,November,DEU,Groups,89.13,2016-11-20
+Resort Hotel,0,206,2017,June,ESP,Direct,248.06,2017-06-06
+City Hotel,0,0,2016,February,ITA,Online TA,123.84,2016-02-24
+Resort Hotel,1,320,2017,February,ITA,Groups,223.14,2017-02-07
+Resort Hotel,0,243,2016,June,ESP,Offline TA/TO,126.31,2016-06-26
+Resort Hotel,1,78,2017,March,DEU,Offline TA/TO,218.67,2017-03-03
+City Hotel,0,249,2016,May,USA,Offline TA/TO,52.32,2016-05-27
+City Hotel,0,356,2017,April,USA,Corporate,77.44,2017-04-11
+City Hotel,1,196,2017,April,ITA,Offline TA/TO,140.88,2017-04-05
+City Hotel,1,121,2017,May,DEU,Groups,134.95,2017-05-25
+Resort Hotel,1,360,2017,May,ITA,Online TA,56.69,2017-05-09
+Resort Hotel,1,143,2017,June,IND,Corporate,242.35,2017-06-23
+City Hotel,0,241,2016,September,GBR,Corporate,154.67,2016-09-08
+Resort Hotel,0,5,2017,July,IND,Groups,172.61,2017-07-01
+Resort Hotel,1,150,2016,December,DEU,Offline TA/TO,164.79,2016-12-27
+City Hotel,0,288,2016,November,DEU,Online TA,189.01,2016-11-07
+Resort Hotel,0,319,2016,October,PRT,Direct,165.63,2016-10-25
+Resort Hotel,0,129,2016,October,ESP,Corporate,66.5,2016-10-11
+Resort Hotel,1,309,2016,April,ESP,Corporate,105.04,2016-04-24
+City Hotel,1,133,2016,June,FRA,Groups,181.83,2016-06-28
+City Hotel,0,43,2016,December,ESP,Corporate,209.87,2016-12-17
+City Hotel,0,196,2017,February,FRA,Groups,217.52,2017-02-26
+City Hotel,0,27,2016,December,DEU,Online TA,92.17,2016-12-19
+City Hotel,0,243,2016,November,FRA,Groups,83.52,2016-11-04
+Resort Hotel,1,6,2017,March,DEU,Groups,144.92,2017-03-21
+Resort Hotel,0,49,2016,February,ITA,Groups,185.7,2016-02-12
+Resort Hotel,1,130,2016,April,USA,Groups,116.99,2016-04-10
+City Hotel,0,266,2016,July,ITA,Offline TA/TO,196.86,2016-07-18
+Resort Hotel,0,6,2016,March,USA,Online TA,159.52,2016-03-10
+City Hotel,1,128,2016,October,FRA,Online TA,187.1,2016-10-17
+City Hotel,1,306,2016,August,GBR,Online TA,173.88,2016-08-10
+City Hotel,1,94,2017,August,GBR,Offline TA/TO,221.29,2017-08-02
+Resort Hotel,0,327,2016,March,IND,Direct,108.91,2016-03-18
+Resort Hotel,0,131,2016,November,ESP,Online TA,188.44,2016-11-27
+Resort Hotel,1,30,2016,December,DEU,Direct,205.42,2016-12-06
+City Hotel,0,312,2016,July,USA,Offline TA/TO,138.11,2016-07-24
+Resort Hotel,0,111,2017,March,GBR,Groups,71.69,2017-03-17
+Resort Hotel,1,128,2017,August,IND,Online TA,70.66,2017-08-08
+Resort Hotel,0,340,2016,February,USA,Direct,79.77,2016-02-08
+City Hotel,0,1,2017,August,IND,Groups,190.01,2017-08-11
+Resort Hotel,0,276,2016,March,FRA,Online TA,130.78,2016-03-12
+Resort Hotel,0,62,2017,May,ITA,Direct,240.83,2017-05-08
+Resort Hotel,0,187,2016,April,ITA,Online TA,130.12,2016-04-02
+Resort Hotel,1,90,2016,July,PRT,Groups,202.09,2016-07-26
+City Hotel,0,322,2016,April,ITA,Groups,109.77,2016-04-19
+City Hotel,1,71,2016,July,PRT,Offline TA/TO,227.04,2016-07-13
+City Hotel,0,199,2017,May,GBR,Corporate,193.95,2017-05-15
+Resort Hotel,0,8,2017,April,PRT,Direct,149.94,2017-04-05
+City Hotel,0,60,2017,February,FRA,Corporate,117.54,2017-02-19
+Resort Hotel,0,76,2017,July,FRA,Online TA,238.02,2017-07-03
+City Hotel,0,241,2016,January,PRT,Offline TA/TO,197.09,2016-01-20
+City Hotel,0,49,2016,November,IND,Corporate,52.87,2016-11-10
+City Hotel,1,58,2016,April,IND,Corporate,217.07,2016-04-18
+City Hotel,1,347,2016,December,USA,Direct,62.62,2016-12-11
+City Hotel,0,164,2016,May,FRA,Online TA,245.17,2016-05-20
+City Hotel,1,212,2016,May,ESP,Direct,117.1,2016-05-24
+City Hotel,0,68,2016,February,GBR,Corporate,137.73,2016-02-11
+Resort Hotel,1,41,2017,May,PRT,Online TA,205.53,2017-05-13
+City Hotel,0,213,2016,October,IND,Offline TA/TO,235.23,2016-10-17
+City Hotel,1,210,2017,April,FRA,Offline TA/TO,78.62,2017-04-06
+City Hotel,0,321,2016,March,DEU,Direct,169.25,2016-03-31
+Resort Hotel,1,271,2016,April,GBR,Corporate,50.91,2016-04-30
+Resort Hotel,0,112,2017,June,IND,Offline TA/TO,222.55,2017-06-03
+Resort Hotel,1,350,2016,June,IND,Groups,60.61,2016-06-01
+City Hotel,0,330,2016,February,ITA,Direct,81.95,2016-02-25
+City Hotel,0,22,2017,April,GBR,Online TA,136.93,2017-04-09
+City Hotel,1,59,2017,June,GBR,Offline TA/TO,81.61,2017-06-11
+Resort Hotel,1,346,2016,July,ITA,Offline TA/TO,168.54,2016-07-22
+City Hotel,1,102,2017,February,USA,Offline TA/TO,115.23,2017-02-26
+City Hotel,0,74,2017,March,FRA,Corporate,144.2,2017-03-22
+Resort Hotel,0,99,2017,April,ITA,Direct,85.61,2017-04-13
+City Hotel,1,30,2017,August,DEU,Offline TA/TO,117.18,2017-08-05
+City Hotel,0,175,2016,June,FRA,Direct,220.33,2016-06-24
+City Hotel,0,295,2016,June,FRA,Online TA,207.91,2016-06-23
+Resort Hotel,0,302,2016,August,IND,Groups,221.39,2016-08-09
+Resort Hotel,0,126,2016,September,ITA,Groups,52.9,2016-09-09
+City Hotel,0,293,2016,June,PRT,Groups,228.36,2016-06-01
+City Hotel,0,17,2017,May,USA,Corporate,58.01,2017-05-31
+Resort Hotel,0,231,2016,April,IND,Offline TA/TO,145.85,2016-04-10
+City Hotel,1,111,2017,February,ESP,Direct,161.7,2017-02-20
+Resort Hotel,0,245,2016,January,DEU,Offline TA/TO,97.81,2016-01-17
+Resort Hotel,0,232,2016,January,IND,Offline TA/TO,221.58,2016-01-25
+Resort Hotel,0,360,2017,April,PRT,Online TA,86.99,2017-04-20
+Resort Hotel,1,151,2016,February,USA,Direct,228.69,2016-02-03
+City Hotel,1,28,2016,December,ITA,Online TA,207.54,2016-12-09
+City Hotel,0,187,2016,February,ITA,Offline TA/TO,126.59,2016-02-11
+City Hotel,0,171,2016,May,FRA,Corporate,162.15,2016-05-21
+City Hotel,0,359,2017,August,FRA,Offline TA/TO,179.81,2017-08-17
+Resort Hotel,1,141,2017,March,PRT,Online TA,120.54,2017-03-09
+Resort Hotel,0,62,2017,June,IND,Corporate,119.05,2017-06-23
+Resort Hotel,1,96,2016,March,IND,Online TA,140.4,2016-03-08
+City Hotel,1,55,2016,March,ESP,Direct,128.14,2016-03-19
+City Hotel,0,266,2016,July,PRT,Direct,189.42,2016-07-28
+Resort Hotel,0,242,2016,May,ITA,Groups,243.91,2016-05-15
+Resort Hotel,1,32,2016,July,PRT,Offline TA/TO,197.54,2016-07-12
+Resort Hotel,0,248,2016,November,IND,Groups,132.34,2016-11-30
+Resort Hotel,0,87,2016,November,DEU,Offline TA/TO,163.45,2016-11-09
+Resort Hotel,0,75,2016,February,ITA,Direct,124.38,2016-02-18
+Resort Hotel,0,364,2016,June,DEU,Offline TA/TO,241.24,2016-06-13
+City Hotel,0,82,2016,June,FRA,Online TA,217.87,2016-06-06
+City Hotel,0,133,2017,March,ITA,Offline TA/TO,248.75,2017-03-27
+City Hotel,1,176,2016,November,ESP,Direct,162.5,2016-11-20
+Resort Hotel,1,62,2016,November,PRT,Groups,157.97,2016-11-04
+Resort Hotel,0,79,2016,November,PRT,Corporate,203.7,2016-11-23
+Resort Hotel,1,293,2016,October,ESP,Corporate,179.45,2016-10-23
+Resort Hotel,1,20,2017,May,ESP,Corporate,117.74,2017-05-05
+City Hotel,0,228,2016,August,ITA,Online TA,111.62,2016-08-13
+Resort Hotel,0,269,2017,August,FRA,Direct,61.01,2017-08-20
+City Hotel,0,346,2017,April,GBR,Corporate,54.51,2017-04-01
+Resort Hotel,0,28,2017,June,ITA,Groups,88.89,2017-06-07
+City Hotel,1,190,2017,January,PRT,Direct,193.19,2017-01-30
+Resort Hotel,0,44,2017,July,FRA,Groups,120.27,2017-07-28
+Resort Hotel,1,212,2017,March,ESP,Corporate,210.74,2017-03-10
+City Hotel,0,171,2017,June,GBR,Corporate,78.73,2017-06-21
+Resort Hotel,0,212,2016,October,ESP,Corporate,67.69,2016-10-06
+Resort Hotel,0,102,2016,May,ESP,Groups,192.05,2016-05-20
+Resort Hotel,1,299,2016,November,DEU,Groups,160.77,2016-11-05
+Resort Hotel,0,134,2016,June,DEU,Groups,94.9,2016-06-06
+City Hotel,0,91,2017,March,IND,Offline TA/TO,180.76,2017-03-03
+City Hotel,1,306,2016,March,ITA,Corporate,73.87,2016-03-09
+Resort Hotel,0,355,2017,May,GBR,Direct,163.11,2017-05-02
+City Hotel,1,74,2016,February,ITA,Groups,219.06,2016-02-29
+City Hotel,1,214,2017,January,ITA,Online TA,121.48,2017-01-04
+Resort Hotel,0,263,2016,March,FRA,Offline TA/TO,108.33,2016-03-19
+City Hotel,1,161,2016,November,DEU,Direct,169.75,2016-11-26
+Resort Hotel,0,6,2016,May,ESP,Corporate,69.17,2016-05-27
+Resort Hotel,0,83,2016,December,GBR,Offline TA/TO,124.6,2016-12-14
+City Hotel,0,314,2017,July,GBR,Groups,150.68,2017-07-26
+Resort Hotel,1,8,2016,May,IND,Direct,233.21,2016-05-14
+Resort Hotel,1,305,2017,March,ITA,Offline TA/TO,188.21,2017-03-28
+Resort Hotel,0,65,2016,August,ESP,Offline TA/TO,55.75,2016-08-15
+Resort Hotel,1,217,2016,March,GBR,Online TA,75.07,2016-03-21
+City Hotel,0,100,2016,February,GBR,Online TA,204.94,2016-02-13
+City Hotel,0,33,2016,February,DEU,Online TA,143.82,2016-02-14
+City Hotel,0,300,2016,July,FRA,Offline TA/TO,206.47,2016-07-29
+Resort Hotel,1,296,2016,October,ITA,Direct,55.85,2016-10-11
+City Hotel,0,258,2016,September,GBR,Online TA,221.03,2016-09-04
+City Hotel,0,87,2016,October,PRT,Online TA,155.77,2016-10-15
+City Hotel,0,187,2017,May,ESP,Groups,234.1,2017-05-01
+City Hotel,0,217,2017,January,FRA,Corporate,86.17,2017-01-23
+City Hotel,0,63,2016,November,IND,Online TA,131.52,2016-11-17
+City Hotel,1,285,2016,October,PRT,Online TA,149.16,2016-10-22
+Resort Hotel,1,307,2017,April,DEU,Groups,148.74,2017-04-12
+City Hotel,1,96,2017,March,GBR,Groups,160.78,2017-03-14
+Resort Hotel,0,344,2017,May,GBR,Groups,85.86,2017-05-18
+Resort Hotel,0,73,2016,May,USA,Groups,154.53,2016-05-02
+City Hotel,0,33,2016,June,ITA,Offline TA/TO,198.29,2016-06-21
+Resort Hotel,0,62,2017,February,FRA,Groups,90.05,2017-02-17
+Resort Hotel,0,303,2017,August,DEU,Groups,105.7,2017-08-18
+Resort Hotel,0,248,2017,February,DEU,Offline TA/TO,145.17,2017-02-18
+Resort Hotel,1,118,2017,May,ESP,Online TA,71.61,2017-05-24
+City Hotel,0,347,2017,May,PRT,Offline TA/TO,197.56,2017-05-25
+Resort Hotel,1,318,2016,November,GBR,Online TA,170.92,2016-11-06
+Resort Hotel,1,251,2017,May,DEU,Corporate,208.55,2017-05-24
+Resort Hotel,0,16,2016,January,USA,Online TA,211.9,2016-01-19
+Resort Hotel,0,235,2017,March,PRT,Online TA,140.02,2017-03-29
+City Hotel,0,361,2016,November,ESP,Groups,161.33,2016-11-06
+Resort Hotel,0,56,2017,May,IND,Corporate,76.9,2017-05-14
+Resort Hotel,0,28,2017,June,USA,Direct,145.18,2017-06-02
+Resort Hotel,1,145,2016,December,ITA,Online TA,168.21,2016-12-27
+City Hotel,1,178,2017,January,PRT,Direct,168.09,2017-01-10
+Resort Hotel,0,210,2016,December,ITA,Online TA,69.47,2016-12-31
+City Hotel,0,352,2016,March,GBR,Direct,99.52,2016-03-27
+City Hotel,1,19,2016,November,IND,Groups,117.52,2016-11-29
+Resort Hotel,0,162,2016,January,USA,Corporate,103.32,2016-01-23
+Resort Hotel,1,51,2017,May,FRA,Direct,114.48,2017-05-15
+Resort Hotel,0,85,2016,December,DEU,Direct,150.55,2016-12-13
+Resort Hotel,0,274,2016,March,FRA,Direct,90.35,2016-03-18
+Resort Hotel,0,115,2017,February,GBR,Corporate,59.51,2017-02-15
+City Hotel,1,271,2017,August,IND,Groups,168.37,2017-08-03
+City Hotel,1,258,2016,November,DEU,Groups,119.46,2016-11-05
+Resort Hotel,0,232,2017,June,ESP,Online TA,90.02,2017-06-11
+City Hotel,1,137,2017,April,USA,Corporate,165.37,2017-04-23
+City Hotel,1,123,2016,May,ESP,Direct,154.45,2016-05-31
+Resort Hotel,0,324,2016,March,FRA,Groups,132.05,2016-03-06
+Resort Hotel,0,351,2016,September,FRA,Groups,214.74,2016-09-19
+City Hotel,1,158,2016,September,IND,Groups,72.71,2016-09-08
+Resort Hotel,0,81,2016,July,DEU,Offline TA/TO,134.4,2016-07-25
+City Hotel,0,90,2017,July,PRT,Groups,101.68,2017-07-17
+City Hotel,0,308,2016,November,DEU,Online TA,61.07,2016-11-17
+Resort Hotel,0,203,2016,April,ESP,Offline TA/TO,229.35,2016-04-02
+City Hotel,0,267,2016,May,DEU,Groups,164.19,2016-05-03
+City Hotel,1,168,2016,November,USA,Offline TA/TO,97.62,2016-11-16
